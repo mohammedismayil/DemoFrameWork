@@ -7,3 +7,8 @@
 
 import Foundation
 
+public class DemoFramework {
+    public static func getUserName() -> String {
+        return "User1"
+    }
+}
