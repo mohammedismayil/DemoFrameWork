@@ -10,11 +10,11 @@
 		</data>
 		<key>Modules/DemoFramework.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		mLNYIr2sbfJ0jMqxS9xuZoZ0oXs=
+		WvDyPhcT80z2Vu3kEqYwhViCAVw=
 		</data>
 		<key>Modules/DemoFramework.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		+qRp6djzID1NND02YmrMud1K0as=
+		Jdg3IYnfRdGP2Rm1+hk6lM0jvxQ=
 		</data>
 		<key>Modules/DemoFramework.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -22,11 +22,11 @@
 		</data>
 		<key>Modules/DemoFramework.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		+qRp6djzID1NND02YmrMud1K0as=
+		Jdg3IYnfRdGP2Rm1+hk6lM0jvxQ=
 		</data>
 		<key>Modules/DemoFramework.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		lK5JDIXcmRBRk7pfVd6Wm5RYAgQ=
+		SSEGdzL2KOkWkLX3+dzdeH70ASU=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -35,14 +35,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QtcQ3LuFPh0M/V/CFgIhsq2LfigqN5ceUkq5Cgb1oTM=
+			j+htMpgQ7MN1idU1TOs7RVhIfL+n6ZPrl1uML3eXLhQ=
 			</data>
 		</dict>
 		<key>Modules/DemoFramework.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ID3WpXUS6u9eWMe1lx1w2YX5QStX04h2IcD20wzJwbQ=
+			/geY0OylLx6pRtqG2UHRszWTgfR06FhwCk+Sqk23Ij8=
 			</data>
 		</dict>
 		<key>Modules/DemoFramework.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -56,14 +56,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ID3WpXUS6u9eWMe1lx1w2YX5QStX04h2IcD20wzJwbQ=
+			/geY0OylLx6pRtqG2UHRszWTgfR06FhwCk+Sqk23Ij8=
 			</data>
 		</dict>
 		<key>Modules/DemoFramework.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			w3objxoRDdzAyCflds+d1t/XrnfPcIYdX453+SIVeNE=
+			oatrg3vr0hwrgrLri1QkYc39fK5Pul35UpJy3pPoTNQ=
 			</data>
 		</dict>
 	</dict>

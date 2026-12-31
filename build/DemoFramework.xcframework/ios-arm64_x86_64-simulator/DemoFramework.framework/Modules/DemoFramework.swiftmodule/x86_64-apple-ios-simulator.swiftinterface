@@ -9,5 +9,9 @@ import _StringProcessing
 import _SwiftConcurrencyShims
 @_hasMissingDesignatedInitializers public class DemoFramework {
   public static func getUserName() -> Swift::String
+  public static func getUserAge() -> Swift::String
+  public static func getUserEmail() -> Swift::String
+  public static func getUserRank() -> Swift::String
+  public static func getUserCategory() -> Swift::String
   @objc deinit
 }

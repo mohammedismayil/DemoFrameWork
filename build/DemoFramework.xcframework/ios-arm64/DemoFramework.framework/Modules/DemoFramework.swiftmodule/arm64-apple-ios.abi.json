@@ -41,6 +41,98 @@
               "AccessControl"
             ],
             "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getUserAge",
+            "printedName": "getUserAge()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13DemoFrameworkAAC10getUserAgeSSyFZ",
+            "mangledName": "$s13DemoFrameworkAAC10getUserAgeSSyFZ",
+            "moduleName": "DemoFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getUserEmail",
+            "printedName": "getUserEmail()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13DemoFrameworkAAC12getUserEmailSSyFZ",
+            "mangledName": "$s13DemoFrameworkAAC12getUserEmailSSyFZ",
+            "moduleName": "DemoFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getUserRank",
+            "printedName": "getUserRank()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13DemoFrameworkAAC11getUserRankSSyFZ",
+            "mangledName": "$s13DemoFrameworkAAC11getUserRankSSyFZ",
+            "moduleName": "DemoFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getUserCategory",
+            "printedName": "getUserCategory()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13DemoFrameworkAAC15getUserCategorySSyFZ",
+            "mangledName": "$s13DemoFrameworkAAC15getUserCategorySSyFZ",
+            "moduleName": "DemoFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
